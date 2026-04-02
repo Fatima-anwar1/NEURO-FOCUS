@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-primary": "#006a70",
+                        "on-background": "#f3eff6",
+                        "primary-fixed-dim": "#00e2ee",
+                        "on-surface-variant": "#acaab0",
+                        "surface-dim": "#0e0e12",
+                        "outline": "#76757a",
+                        "background": "#0e0e12",
+                        "error": "#ff716c",
+                        "on-tertiary-fixed": "#1f0052",
+                        "tertiary-fixed-dim": "#b190ff",
+                        "surface-bright": "#2c2b32",
+                        "surface-container-highest": "#25252b",
+                        "primary": "#99f7ff",
+                        "on-secondary": "#370053",
+                        "on-secondary-container": "#fff5fd",
+                        "on-tertiary-fixed-variant": "#4700a7",
+                        "tertiary-fixed": "#bda1ff",
+                        "on-surface": "#f3eff6",
+                        "on-secondary-fixed-variant": "#8000b9",
+                        "secondary": "#d078ff",
+                        "on-tertiary": "#290067",
+                        "surface-variant": "#25252b",
+                        "on-primary-fixed": "#004145",
+                        "on-tertiary-container": "#f8f1ff",
+                        "secondary-fixed-dim": "#e6b0ff",
+                        "surface": "#0e0e12",
+                        "inverse-surface": "#fcf8fe",
+                        "tertiary-dim": "#874cff",
+                        "surface-container-low": "#131317",
+                        "on-primary-container": "#00555a",
+                        "tertiary-container": "#7000ff",
+                        "primary-fixed": "#00f1fe",
+                        "surface-container-high": "#1f1f25",
+                        "surface-container": "#19191e",
+                        "on-error-container": "#ffa8a3",
+                        "outline-variant": "#48474c",
+                        "on-secondary-fixed": "#56007d",
+                        "secondary-container": "#9500d6",
+                        "secondary-dim": "#b418ff"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-border {
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .neon-glow-primary {
+            box-shadow: 0 0 20px rgba(0, 241, 254, 0.3);
+        }
+        .neon-glow-secondary {
+            box-shadow: 0 0 25px rgba(149, 0, 214, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/60 dark:bg-[#0e0e12]/60 backdrop-blur-xl border-b border-white/10 shadow-[0_0_20px_rgba(0,242,255,0.08)]">
+<div class="flex justify-between items-center px-6 h-16 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#99f7ff]" data-icon="menu">menu</span>
+<span class="text-xl font-bold tracking-tighter text-[#99f7ff] font-headline">NeuroFocus</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#99f7ff] font-bold font-headline hover:text-[#99f7ff] hover:bg-white/5 transition-all px-3 py-1 rounded-lg" href="#">Home</a>
+<a class="text-[#acaab0] font-headline hover:text-[#99f7ff] hover:bg-white/5 transition-all px-3 py-1 rounded-lg" href="#features">Features</a>
+<a class="text-[#acaab0] font-headline hover:text-[#99f7ff] hover:bg-white/5 transition-all px-3 py-1 rounded-lg" href="#about">About</a>
+<a class="text-[#acaab0] font-headline hover:text-[#99f7ff] hover:bg-white/5 transition-all px-3 py-1 rounded-lg" href="#">Contact</a>
+</nav>
+<button class="bg-gradient-to-br from-primary to-primary-fixed text-on-primary-container px-6 py-2 rounded-full font-bold text-sm hover:scale-95 duration-200 transition-all neon-glow-primary">
+                Get Started
+            </button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+<!-- Atmospheric Depth Gradients -->
+<div class="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] bg-primary/10 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] bg-secondary/10 blur-[120px] rounded-full"></div>
+<div class="container mx-auto px-6 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+<div class="text-left">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-low border border-outline-variant/20 mb-6">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="text-[10px] font-label uppercase tracking-widest text-secondary">Neural Interface Active</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-headline font-bold text-on-surface leading-[1.1] mb-6 -tracking-wider">
+                        Unlock Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Brain’s Full</span> Potential
+                    </h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-xl mb-10 leading-relaxed">
+                        NeuroFocus uses AI to help you concentrate, manage time, and boost productivity like never before. Experience the digital curator for your cognitive flow.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-fixed text-on-primary-container px-10 py-4 rounded-xl font-bold text-lg hover:scale-105 duration-300 transition-all neon-glow-primary">
+                            Start Focusing
+                        </button>
+<button class="bg-surface-container-high/40 backdrop-blur-md border border-white/10 text-on-surface px-10 py-4 rounded-xl font-bold text-lg hover:bg-surface-container-highest transition-all">
+                            View Demo
+                        </button>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-[2rem] blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+<div class="relative bg-surface-container-low rounded-[2rem] overflow-hidden glass-border">
+<img alt="Futuristic abstract visualization of a neural network with glowing neon cyan and purple light trails" class="w-full h-auto aspect-square object-cover opacity-80 mix-blend-screen" data-alt="abstract high-tech 3D visualization of neural networks glowing in electric cyan and purple against a deep black void background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFCJ3yYhY--aNOM8XDeXfGZMkeclcJmNZmkKSlPS2e6B8A8UQ867nVjOaaJZs8IosFDosPMEGVdcY18forqUh1OCXTgl2_iPd7u3Hja1URnYL8ZUXitowymMxjOZalrMvYom8TflGxPuVQRDG3uMnyCpTQP_T1wB6X5YR1kP_O8tRVUH2bUPSYp_0tDURsCbDclM1MMSHEanHqlFdrvlU6SNYnN_QkPPympxoucbIYonHJFyr_YlR2hSpHMweT_72qmEOXnIiUFO_0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<!-- Floating Data Card -->
+<div class="absolute -bottom-6 -left-6 bg-surface-bright/80 backdrop-blur-xl p-6 rounded-2xl glass-border shadow-2xl max-w-[200px]">
+<span class="text-[10px] font-label text-primary uppercase tracking-tighter">Focus Score</span>
+<div class="text-3xl font-headline font-bold text-on-surface mt-1">98.4%</div>
+<div class="w-full bg-outline-variant/20 h-1 mt-3 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[98%]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-32 bg-surface-container-lowest" id="features">
+<div class="container mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-2xl">
+<h2 class="text-[10px] font-label text-secondary uppercase tracking-[0.3em] mb-4">Core Ecosystem</h2>
+<h3 class="text-4xl md:text-5xl font-headline font-bold text-on-surface">Smart Features</h3>
+</div>
+<p class="text-on-surface-variant max-w-xs text-sm">
+                        Engineered to eliminate cognitive friction and maximize your mental output through precision AI tools.
+                    </p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group relative bg-surface-container-low/40 p-10 rounded-xl glass-border hover:bg-surface-container-high/60 transition-all duration-500 overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 blur-3xl group-hover:bg-primary/20 transition-all"></div>
+<div class="mb-8 w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="bolt">bolt</span>
+</div>
+<h4 class="text-2xl font-headline font-bold text-on-surface mb-4">AI Focus Mode</h4>
+<p class="text-on-surface-variant leading-relaxed mb-6">Smart system that removes distractions in real-time, adapting to your environmental triggers.</p>
+<div class="flex items-center gap-2 text-primary font-bold text-sm cursor-pointer group/link">
+                            Learn more 
+                            <span class="material-symbols-outlined text-sm transition-transform group-hover/link:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative bg-surface-container-low/40 p-10 rounded-xl glass-border hover:bg-surface-container-high/60 transition-all duration-500 overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 blur-3xl group-hover:bg-secondary/20 transition-all"></div>
+<div class="mb-8 w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="timer">timer</span>
+</div>
+<h4 class="text-2xl font-headline font-bold text-on-surface mb-4">Deep Work Timer</h4>
+<p class="text-on-surface-variant leading-relaxed mb-6">Advanced Pomodoro sessions synced with your circadian rhythms for peak mental endurance.</p>
+<div class="flex items-center gap-2 text-secondary font-bold text-sm cursor-pointer group/link">
+                            Explore logic 
+                            <span class="material-symbols-outlined text-sm transition-transform group-hover/link:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative bg-surface-container-low/40 p-10 rounded-xl glass-border hover:bg-surface-container-high/60 transition-all duration-500 overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-tertiary/5 blur-3xl group-hover:bg-tertiary/20 transition-all"></div>
+<div class="mb-8 w-14 h-14 rounded-2xl bg-tertiary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="monitoring">monitoring</span>
+</div>
+<h4 class="text-2xl font-headline font-bold text-on-surface mb-4">Mind Analytics</h4>
+<p class="text-on-surface-variant leading-relaxed mb-6">Track focus patterns and performance metrics with granular data-driven insights.</p>
+<div class="flex items-center gap-2 text-tertiary font-bold text-sm cursor-pointer group/link">
+                            View metrics 
+                            <span class="material-symbols-outlined text-sm transition-transform group-hover/link:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Section -->
+<section class="py-24 relative">
+<div class="container mx-auto px-6">
+<div class="relative rounded-[2.5rem] p-12 md:p-24 overflow-hidden text-center bg-surface-container-high glass-border neon-glow-secondary">
+<div class="absolute inset-0 bg-gradient-to-br from-secondary/20 to-tertiary/20 opacity-50"></div>
+<div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle at 50% 50%, rgba(149, 0, 214, 0.1) 0%, transparent 70%);"></div>
+<div class="relative z-10">
+<h2 class="text-3xl md:text-5xl font-headline font-bold text-on-surface mb-8">Test Your Focus Level</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto mb-12 text-lg">
+                            Ready to see how you measure up? Our diagnostic AI can analyze your current cognitive flow in seconds.
+                        </p>
+<button class="bg-secondary-container text-on-secondary-container px-12 py-5 rounded-full font-black text-lg hover:scale-110 transition-transform duration-300 neon-glow-secondary">
+                            Check Now
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-32 overflow-hidden" id="about">
+<div class="container mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-64 h-64 bg-primary/20 blur-[100px] rounded-full"></div>
+<img alt="Futuristic abstract visualization of a neural network with glowing neon cyan and purple light trails" class="rounded-3xl glass-border relative z-10 w-full object-cover aspect-[4/5] grayscale hover:grayscale-0 transition-all duration-700" data-alt="futuristic server room with glowing blue cables and clean high-tech surfaces representing artificial intelligence infrastructure" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFCJ3yYhY--aNOM8XDeXfGZMkeclcJmNZmkKSlPS2e6B8A8UQ867nVjOaaJZs8IosFDosPMEGVdcY18forqUh1OCXTgl2_iPd7u3Hja1URnYL8ZUXitowymMxjOZalrMvYom8TflGxPuVQRDG3uMnyCpTQP_T1wB6X5YR1kP_O8tRVUH2bUPSYp_0tDURsCbDclM1MMSHEanHqlFdrvlU6SNYnN_QkPPympxoucbIYonHJFyr_YlR2hSpHMweT_72qmEOXnIiUFO_0"/>
+</div>
+<div>
+<h2 class="text-[10px] font-label text-primary uppercase tracking-[0.3em] mb-4">Our Vision</h2>
+<h3 class="text-4xl md:text-5xl font-headline font-bold text-on-surface mb-8 leading-tight">
+                            Peak mental performance is the new <span class="text-primary italic">competitive edge.</span>
+</h3>
+<p class="text-lg text-on-surface-variant mb-8 leading-relaxed">
+                            NeuroFocus is designed for students and creators who want to achieve peak mental performance using smart AI tools. We believe the future of work isn't about working more—it's about working deeper.
+                        </p>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+<div>
+<h5 class="font-bold text-on-surface">Precision Focus AI</h5>
+<p class="text-sm text-on-surface-variant">Real-time neural adaptation for sustained concentration.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+<div>
+<h5 class="font-bold text-on-surface">Creator First UI</h5>
+<p class="text-sm text-on-surface-variant">Minimalist interfaces that get out of your way.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 bg-gradient-to-b from-background to-surface-container-low">
+<div class="container mx-auto px-6 text-center">
+<div class="max-w-4xl mx-auto">
+<h2 class="text-5xl md:text-7xl font-headline font-bold text-on-surface mb-12 -tracking-widest">
+                        Ready to upgrade <br/>your <span class="text-primary underline decoration-primary/30">focus?</span>
+</h2>
+<button class="bg-gradient-to-r from-primary to-secondary text-on-primary-container px-14 py-6 rounded-2xl font-black text-xl hover:shadow-[0_0_40px_rgba(0,241,254,0.3)] transition-all transform hover:-translate-y-1">
+                        Get Started Now
+                    </button>
+<div class="mt-12 flex items-center justify-center gap-8 opacity-40 grayscale contrast-125">
+<span class="font-headline font-bold text-2xl">STITCH</span>
+<span class="font-headline font-bold text-2xl">LUMINA</span>
+<span class="font-headline font-bold text-2xl">VOXEL</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#0e0e12] w-full py-12 border-t border-white/5 font-body text-sm leading-relaxed">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col gap-2">
+<span class="text-lg font-bold text-[#99f7ff] font-headline">NeuroFocus AI</span>
+<span class="text-[#acaab0]">© 2024 NeuroFocus AI. All rights reserved.</span>
+<span class="text-[10px] text-outline uppercase tracking-widest mt-2">Created by Stitch AI Designer</span>
+</div>
+<div class="flex gap-8">
+<a class="text-[#acaab0] hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="text-[#acaab0] hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="text-[#acaab0] hover:text-white transition-colors" href="#">Twitter</a>
+<a class="text-[#acaab0] hover:text-white transition-colors" href="#">GitHub</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-[#acaab0] hover:bg-white/5 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm" data-icon="public">public</span>
+</div>
+<div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-[#acaab0] hover:bg-white/5 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm" data-icon="code">code</span>
+</div>
+</div>
+</div>
+</footer>
+<script src="main.js"></script>
+</body></html>
